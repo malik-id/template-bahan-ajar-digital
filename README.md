@@ -12,7 +12,7 @@ TBAD adalah template HTML mandiri untuk penyusunan bahan ajar digital lintas mat
 2. Pilih **Edit Konten Template** untuk menyesuaikan identitas dan konten materi.
 3. Sesuaikan program studi, semester, dosen pengampu, topik, capaian pembelajaran, isi materi, diagram, kuis, dan slide sesuai RPS.
 4. Ekspor HTML bahan ajar baru dengan pola nama `TBAD_<Mata_Kuliah>_Pertemuan_<Nomor>.html`.
-5. Gunakan **Unduh salinan master** untuk menyimpan `Template_Bahan_Ajar_Digital_v1.3.html` sebagai acuan desain.
+5. Gunakan **Unduh salinan master** untuk menyimpan `Template_Bahan_Ajar_Digital.html` sebagai acuan desain.
 
 ## Fitur utama
 

@@ -1,15 +1,18 @@
-# Master Template Bahan Ajar Digital Interaktif
+# Template Bahan Ajar Digital (TBAD)
 
-**Versi 1.2** | Universitas Mega Buana Palopo
+**Versi 1.3** | Universitas Mega Buana Palopo
 
-Template HTML mandiri untuk penyusunan bahan ajar digital lintas mata kuliah.
+**Pengembang:** Abdul Malik, S.Kom., M.Cs.
+
+TBAD adalah template HTML mandiri untuk penyusunan bahan ajar digital lintas mata kuliah, dengan mode baca dan presentasi interaktif dalam satu file. Template responsif dan dapat digunakan secara offline.
 
 ## Penggunaan
 
 1. Unduh `index.html` dan buka menggunakan browser.
 2. Pilih **Edit Konten Template** untuk menyesuaikan identitas dan konten materi.
 3. Sesuaikan program studi, semester, dosen pengampu, topik, capaian pembelajaran, isi materi, diagram, kuis, dan slide sesuai RPS.
-4. Ekspor HTML bahan ajar baru. Pertahankan master template sebagai acuan desain.
+4. Ekspor HTML bahan ajar baru dengan pola nama `TBAD_<Mata_Kuliah>_Pertemuan_<Nomor>.html`.
+5. Gunakan **Unduh salinan master** untuk menyimpan `Template_Bahan_Ajar_Digital_v1.3.html` sebagai acuan desain.
 
 ## Fitur utama
 
@@ -22,6 +25,7 @@ Template HTML mandiri untuk penyusunan bahan ajar digital lintas mata kuliah.
 
 ## Riwayat versi
 
+- **v1.3**: Penamaan produk menjadi Template Bahan Ajar Digital (TBAD), pembaruan identitas pada halaman utama, mode presentasi, footer cetak, dokumentasi, dan nama file ekspor. Desain dan fungsi v1.2 dipertahankan.
 - **v1.2**: Pengaturan program studi, semester, dan dosen pengampu.
 - **v1.1**: Penambahan identitas dosen pengampu.
 - **v1.0**: Master template awal dengan mode baca dan mode presentasi.

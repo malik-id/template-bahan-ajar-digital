@@ -18,7 +18,7 @@ Template HTML mandiri untuk penyusunan bahan ajar digital lintas mata kuliah.
 - Diagram SVG, grafik, tabel, formula, dan contoh kode.
 - Simulasi, lembar kerja, dan kuis interaktif.
 - Pengaturan identitas dan ekspor HTML.
-- Akses offline dan fitur cetak.
+- Akses offline dan fitur cetak pdf.
 
 ## Riwayat versi
 
